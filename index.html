@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2ed">
+  <meta name="description" content="A little corner of the internet, created just for Maya.">
+  <title>For Maya, with love</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="opening" id="opening" aria-labelledby="opening-title">
+    <video class="opening-video" id="opening-video" autoplay muted playsinline webkit-playsinline loop preload="auto" aria-hidden="true">
+      <source src="Music/Then%20You...%20And%20Me%20-%20Vybz%20Kartel%20(720p,%20h264).mp4" type="video/mp4">
+    </video>
+    <div class="opening-video-overlay" aria-hidden="true"></div>
+    <div class="opening-glow" aria-hidden="true"></div>
+    <div class="petals" aria-hidden="true">
+      <span class="petal petal-one">✿</span>
+      <span class="petal petal-two">✦</span>
+      <span class="petal petal-three">✿</span>
+      <span class="petal petal-four">·</span>
+      <span class="petal petal-five">✦</span>
+    </div>
+    <div class="opening-content">
+      <p class="eyebrow opening-eyebrow">A little surprise for someone special...</p>
+      <h1 id="opening-title">MAYA <span aria-label="heart">♥</span></h1>
+      <button class="button button-light" id="open-surprise" type="button">
+        ENTER YOUR SURPRISE <span aria-hidden="true">♥</span>
+      </button>
+      <p class="opening-note">Take your time. This is just for you.</p>
+      <div class="video-fallback" id="video-fallback" hidden>
+        <p class="video-status" id="video-status" role="status"></p>
+        <button class="video-retry" id="video-retry" type="button" hidden>Tap to play video</button>
+      </div>
+    </div>
+    <div class="opening-bottom" aria-hidden="true"><span></span> MADE FOR MAYA <span></span></div>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Maya, with love — home"><span>M</span><i>for Maya</i></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#letter">The letter</a>
+      <a href="#reasons">Little things</a>
+      <a href="#memories">Memories</a>
+      <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
+        <span class="music-icon" aria-hidden="true">♫</span><span class="music-label">Play gentle music</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home" tabindex="-1">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A note from Ibrahim</p>
+        <h1>For you,<br><em>Maya.</em></h1>
+        <p class="hero-subtitle">A little corner of the internet,<br class="desktop-break"> created just for you.</p>
+        <a class="text-link" href="#letter">Take a look around <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-disc">
+          <div class="art-inner">
+            <span class="art-kicker">for all the</span>
+            <span class="art-title">little<br><i>things</i></span>
+            <span class="art-heart">♥</span>
+          </div>
+        </div>
+        <span class="art-sparkle sparkle-one">✳</span>
+        <span class="art-sparkle sparkle-two">✧</span>
+        <span class="art-caption">a reminder, always</span>
+      </div>
+      <div class="hero-index" aria-hidden="true">01 <span></span> A THOUGHT FOR YOU</div>
+    </section>
+
+    <section class="letter-section section-wrap" id="letter">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A few words, from me</p>
+        <h2>Today's love letter<span class="gold-dot">.</span></h2>
+        <p class="section-intro">No occasion needed. You deserve to hear it anyway.</p>
+      </div>
+      <div class="letter-stage reveal">
+        <div class="letter-decoration" aria-hidden="true">M <span>♥</span></div>
+        <div class="letter-card" id="letter-card">
+          <div class="letter-topline"><span>A LETTER FOR MAYA</span><span>WITH LOVE, ALWAYS</span></div>
+          <div class="letter-fold" aria-hidden="true"></div>
+          <button class="letter-open" id="letter-open" type="button" aria-expanded="false" aria-controls="letter-copy">
+            <span class="envelope-illustration" aria-hidden="true">
+              <span class="envelope-paper"></span>
+              <span class="envelope-base"></span>
+              <span class="envelope-flap"></span>
+              <span class="envelope-seal">♥</span>
+            </span>
+            <span class="letter-open-title">A little note for you</span>
+            <span class="letter-open-hint">Tap to open <span aria-hidden="true">↗</span></span>
+          </button>
+          <article class="letter-copy" id="letter-copy" hidden>
+            <p class="letter-date">For you, today and every day</p>
+            <p>Dear Maya,</p>
+            <p>I wanted to make you a little space that feels like the way I see you: thoughtful, bright, and quietly extraordinary. The world is better with your laugh in it, and ordinary days have a way of feeling special when I get to share them with you.</p>
+            <p>Thank you for being exactly who you are. I hope this reminds you, whenever you need it, that you are appreciated more than a page could ever say.</p>
+            <p class="letter-signoff">Yours truly,</p>
+            <p class="signature">Ibrahim (Sigon) <span aria-label="heart">♥</span></p>
+          </article>
+        </div>
+        <p class="letter-footnote">Written with care, saved here for you.</p>
+      </div>
+    </section>
+
+    <section class="reasons-section section-wrap" id="reasons">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The things that make you, you</p>
+        <h2>Reasons I appreciate you<span class="gold-dot">.</span></h2>
+        <p class="section-intro">A few little truths. Tap each one to open.</p>
+      </div>
+      <div class="reasons-grid">
+        <article class="reason-card reveal">
+          <span class="reason-number">01</span><span class="reason-icon" aria-hidden="true">✳</span>
+          <h3>Your kind heart</h3>
+          <p class="reason-hidden">You make people feel seen. That kind of kindness stays with them.</p>
+          <button class="reason-toggle" type="button" aria-expanded="false">Read this one <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="reason-card reveal">
+          <span class="reason-number">02</span><span class="reason-icon" aria-hidden="true">☼</span>
+          <h3>Your laugh</h3>
+          <p class="reason-hidden">It has a way of making even an ordinary day feel lighter.</p>
+          <button class="reason-toggle" type="button" aria-expanded="false">Read this one <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="reason-card reveal">
+          <span class="reason-number">03</span><span class="reason-icon" aria-hidden="true">✧</span>
+          <h3>The way you care</h3>
+          <p class="reason-hidden">You notice the small things, and somehow make them matter.</p>
+          <button class="reason-toggle" type="button" aria-expanded="false">Read this one <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="reason-card reveal">
+          <span class="reason-number">04</span><span class="reason-icon" aria-hidden="true">♡</span>
+          <h3>Uko special, Maya</h3>
+          <p class="reason-hidden">Si maneno mingi tu — you genuinely make life feel warmer.</p>
+          <button class="reason-toggle" type="button" aria-expanded="false">Read this one <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="reason-card reveal">
+          <span class="reason-number">05</span><span class="reason-icon" aria-hidden="true">❋</span>
+          <h3>Roho yako nzuri</h3>
+          <p class="reason-hidden">Wema wako huonekana kwa kila kitu kidogo unachofanya. Asante kwa kuwa wewe.</p>
+          <button class="reason-toggle" type="button" aria-expanded="false">Read this one <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="reason-card reveal">
+          <span class="reason-number">06</span><span class="reason-icon" aria-hidden="true">∞</span>
+          <h3>Just being you</h3>
+          <p class="reason-hidden">Hakuna mwingine kama wewe. And I'm really glad I know you.</p>
+          <button class="reason-toggle" type="button" aria-expanded="false">Read this one <span aria-hidden="true">＋</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="memories-section section-wrap" id="memories">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The moments worth keeping</p>
+        <h2>Our little gallery<span class="gold-dot">.</span></h2>
+        <p class="section-intro">A place for the moments that feel like us.</p>
+      </div>
+      <div class="memories-grid">
+        <article class="memory-card memory-tall reveal">
+          <div class="memory-image memory-rose"><img alt="" hidden><span class="memory-symbol" aria-hidden="true">✳</span></div>
+          <div class="memory-meta"><span>01 — A favourite moment</span><label class="photo-add">Add a photo<input type="file" accept="image/*" aria-label="Add a photo to favourite moment"></label></div>
+        </article>
+        <article class="memory-card reveal">
+          <div class="memory-image memory-sand"><img alt="" hidden><span class="memory-symbol" aria-hidden="true">♡</span></div>
+          <div class="memory-meta"><span>02 — One to remember</span><label class="photo-add">Add a photo<input type="file" accept="image/*" aria-label="Add a photo to one to remember"></label></div>
+        </article>
+        <article class="memory-card reveal">
+          <div class="memory-image memory-blush"><img alt="" hidden><span class="memory-symbol" aria-hidden="true">✧</span></div>
+          <div class="memory-meta"><span>03 — Just because</span><label class="photo-add">Add a photo<input type="file" accept="image/*" aria-label="Add a photo to just because"></label></div>
+        </article>
+      </div>
+      <p class="gallery-note reveal">Choose a picture to fill a frame, then tap it to view. Photos are shown only for this visit.</p>
+    </section>
+
+    <section class="surprise-section section-wrap">
+      <div class="surprise-panel reveal">
+        <span class="surprise-star" aria-hidden="true">✧</span>
+        <p class="eyebrow">Before you go</p>
+        <h2>There's one more thing<span class="gold-dot">.</span></h2>
+        <button class="button button-dark" id="one-more" type="button" aria-expanded="false" aria-controls="hidden-message">
+          One more surprise <span aria-hidden="true">♥</span>
+        </button>
+        <p class="hidden-message" id="hidden-message" hidden>
+          <span class="message-heart" aria-hidden="true">♥</span>
+          Wherever life takes us, I hope you never forget how much joy you bring into the world — and into my life. You deserve all the soft, lovely things.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-mark" href="#home" aria-label="Back to top">M<span>♥</span></a>
+    <p>Made with love, just for Maya. <span class="footer-heart" aria-hidden="true">♥</span></p>
+    <p class="footer-credit">Designed &amp; Developed by Ibrahim (Sigon).</p>
+    <a class="back-to-top" href="#home">Back to the beginning ↑</a>
+  </footer>
+
+  <dialog class="image-viewer" id="image-viewer" aria-label="Photo viewer">
+    <button class="viewer-close" id="viewer-close" type="button" aria-label="Close photo">×</button>
+    <img id="viewer-image" alt="Selected memory">
+  </dialog>
+</body>
+</html>
